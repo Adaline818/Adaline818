@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="mailto:adalinedsilvaconosa@gmail.com"><img src="https://img.shields.io/badge/Email-adalinedsilvaconosa%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/adaline-dsilva/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <img src="https://img.shields.io/badge/Location-Bengaluru%2C%20India-2C5364?style=for-the-badge&logo=googlemaps&logoColor=white" />
 </p>
 
