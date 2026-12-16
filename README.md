@@ -1,7 +1,7 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Adaline%20Conosa%20D'Silva&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20%26%20Machine%20Learning%20Engineer&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Adaline%20Conosa%20D%27Silva&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20and%20Machine%20Learning%20Engineer&descAlignY=58&descSize=18" width="100%"/>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=2C7DA0&center=true&vCenter=true&width=600&lines=B.Tech+CSE+%E2%80%A2+NMAMIT+%E2%80%A2+Class+of+2026;Building+ML+models+and+the+software+around+them;2+software+development+internships;Open+to+Software+and+AI%2FML+roles" alt="Typing intro" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=2C7DA0&center=true&vCenter=true&width=720&lines=B.Tech+CSE+%E2%80%A2+NMAMIT+%E2%80%A2+Class+of+2026;Building+ML+models+and+the+software+around+them;2+software+development+internships;Open+to+Software+and+AI%2FML+roles" alt="Typing intro" /></a>
 </p>
 
 <p align="center">
