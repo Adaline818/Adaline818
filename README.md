@@ -64,6 +64,19 @@ Predicts suicide rates across **101 countries** from **27,820 records**. Compare
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🤖 [docQandA: RAG Document Chatbot](https://github.com/Adaline818/docQandA)
+Answers questions **only from your own documents** using **Retrieval-Augmented Generation**. Retrieves the top 5 passages with Azure AI Search, answers with Azure OpenAI, cites its sources and says "not sure" instead of guessing.
+
+`Python` `Azure AI Search` `Azure OpenAI` `RAG`
+
+</td>
+<td width="50%" valign="top">
+
+</td>
+</tr>
 </table>
 
 ---
