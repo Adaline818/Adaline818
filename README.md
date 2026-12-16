@@ -1,47 +1,73 @@
-# Hi, I'm Adaline Conosa D'Silva 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Adaline%20Conosa%20D'Silva&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20%26%20Machine%20Learning%20Engineer&descAlignY=58&descSize=18" width="100%"/>
 
-**Software and Machine Learning Engineer** | B.Tech CSE, NMAM Institute of Technology (2026) | Bengaluru, India
+<p align="center">
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=2C7DA0&center=true&vCenter=true&width=600&lines=B.Tech+CSE+%E2%80%A2+NMAMIT+%E2%80%A2+Class+of+2026;Building+ML+models+and+the+software+around+them;2+software+development+internships;Open+to+Software+and+AI%2FML+roles" alt="Typing intro" /></a>
+</p>
 
-I build machine learning models and the software around them, from data preprocessing and training to evaluation and deployment. I have done two software development internships and I am now looking for full-time roles in software development and AI/ML.
-
----
-
-## 💼 Experience
-
-**Software Development Intern, Ganglia Technologies** (Jun 2025 to Aug 2025)
-- Built an AI/ML module that detects dental issues from panoramic X-ray images, from data preprocessing to integrating the model into the product.
-- Fixed bugs and refactored interface components of an internal tool, and took part in Agile sprints and code reviews.
-
-**Software Development Intern, Prodigy InfoTech** (Jun 2024 to Jul 2024)
-- Built 3 web applications, including a full-stack e-commerce app on MySQL and a live weather app using a REST API.
+<p align="center">
+  <a href="mailto:adalinedsilvaconosa@gmail.com"><img src="https://img.shields.io/badge/Email-adalinedsilvaconosa%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <img src="https://img.shields.io/badge/Location-Bengaluru%2C%20India-2C5364?style=for-the-badge&logo=googlemaps&logoColor=white" />
+</p>
 
 ---
 
-## 🚀 Featured Projects
+### 👩‍💻 About me
 
-| Project | What it does | Tech |
-|---|---|---|
-| [Suicide Rate Prediction](https://github.com/Adaline818/suicide-rate-prediction) | Predicts suicide rates across 101 countries from 27,820 records. Compares KNN, Decision Tree and Gradient Boosting, and shows how I found and fixed data leakage. | Python, scikit-learn, Pandas |
-| Privacy-Enabled Federated Learning for CKD Diagnosis | 3 simulated hospitals train one kidney disease model without sharing patient data, using FedAvg and differential privacy. 95.40% accuracy, 0.9575 AUC-ROC. | Python, PyTorch, Flask |
-| Predictive Risk Classification | Compares Logistic Regression and Random Forest with cross-validation on demographic and behavioural data. | Python, Pandas |
-
----
-
-## 🛠️ Skills
-
-**Languages:** Python, Java, JavaScript, SQL, C
-
-**Machine Learning:** PyTorch, scikit-learn, NumPy, Pandas, model evaluation, cross-validation, federated learning
-
-**Web and Backend:** Flask, Spring Boot, React.js, REST APIs, HTML, CSS
-
-**Databases and Tools:** MySQL, MongoDB, Git, GitHub
-
-**Currently learning:** LLMs, Retrieval-Augmented Generation (RAG) and Agentic AI
+- 🎓 B.Tech in Computer Science and Engineering, **NMAM Institute of Technology** (2022 to 2026)
+- 🧠 I build machine learning models end to end: data preprocessing, training, evaluation and deployment
+- 💼 Two software development internships, at **Ganglia Technologies** and **Prodigy InfoTech**
+- 🌱 Currently learning **LLMs, Retrieval-Augmented Generation (RAG) and Agentic AI**
+- 🎯 Looking for full-time roles in **software development and AI/ML**
 
 ---
 
-## 📫 Reach me
+### 🛠️ Tech stack
 
-- Email: [adalinedsilvaconosa@gmail.com](mailto:adalinedsilvaconosa@gmail.com)
-- LinkedIn: [your LinkedIn link here](https://www.linkedin.com/in/YOUR-LINKEDIN)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,js,c,mysql,mongodb&perline=6" /><br/><br/>
+  <img src="https://skillicons.dev/icons?i=pytorch,sklearn,flask,spring,react,html,css&perline=7" /><br/><br/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode&perline=3" />
+</p>
+
+---
+
+### 💼 Experience
+
+**Software Development Intern** · Ganglia Technologies · *Jun 2025 to Aug 2025*
+- Built an AI/ML module that detects dental issues from panoramic X-ray images, from data preprocessing to integrating the model into the product
+- Fixed bugs and refactored interface components of an internal tool; took part in Agile sprints and code reviews
+
+**Software Development Intern** · Prodigy InfoTech · *Jun 2024 to Jul 2024*
+- Built 3 web applications, including a full-stack e-commerce app on MySQL and a live weather app using a REST API
+
+---
+
+### 🚀 Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 📊 [Suicide Rate Prediction](https://github.com/Adaline818/suicide-rate-prediction)
+Predicts suicide rates across **101 countries** from **27,820 records**. Compares KNN, Decision Tree and Gradient Boosting, and shows how I **found and fixed data leakage**.
+
+`Python` `scikit-learn` `Pandas` `SciPy`
+
+</td>
+<td width="50%" valign="top">
+
+#### 🏥 Privacy-Enabled Federated Learning for CKD
+3 simulated hospitals train one kidney disease model **without sharing patient data**, using FedAvg and differential privacy. **95.40% accuracy, 0.9575 AUC-ROC**, deployed in a Flask app.
+
+`Python` `PyTorch` `Flask`
+
+</td>
+</tr>
+</table>
+
+---
+
+<p align="center"><i>Thanks for visiting! Feel free to reach out about opportunities or collaborations.</i></p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=110&section=footer" width="100%"/>
