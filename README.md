@@ -75,6 +75,11 @@ Answers questions **only from your own documents** using **Retrieval-Augmented G
 </td>
 <td width="50%" valign="top">
 
+#### 📰 [Multi-Agent News Pipeline](https://github.com/Adaline818/MultiAgentNewsPipeline)
+**5 AI agents** work in sequence (topic analyst, evidence checker, story planner, headline writer, senior editor) to turn a news topic into a **neutral, fact-checked report**.
+
+`Python` `Azure OpenAI` `Multi-agent`
+
 </td>
 </tr>
 </table>
