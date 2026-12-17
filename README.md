@@ -93,6 +93,11 @@ A support chatbot that **remembers each customer's past issues** across sessions
 </td>
 <td width="50%" valign="top">
 
+#### ✉️ [AI Email Automation](https://github.com/Adaline818/ai-email-automation)
+Writes an email from a **topic, recipient and tone**, then **validates** that all 5 sections are present and parses them into a **Pydantic** model.
+
+`Python` `Azure OpenAI` `Pydantic` `Logging`
+
 </td>
 </tr>
 </table>
