@@ -100,6 +100,19 @@ Writes an email from a **topic, recipient and tone**, then **validates** that al
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🌦️ [Weather Info Agent](https://github.com/Adaline818/agentic-ai-weather)
+Fetches **live weather** from a public API with **3 retries and timeouts**, validates the response, and decides whether it suits outdoor activities. Logs every step.
+
+`Python` `requests` `REST API` `Logging`
+
+</td>
+<td width="50%" valign="top">
+
+</td>
+</tr>
 </table>
 
 ---
