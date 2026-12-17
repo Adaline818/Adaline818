@@ -111,6 +111,11 @@ Fetches **live weather** from a public API with **3 retries and timeouts**, vali
 </td>
 <td width="50%" valign="top">
 
+#### 🎙️ [Speech-to-Text Utility](https://github.com/Adaline818/speech-to-text-utility)
+A **Streamlit web app**: upload audio, preview it, and **transcribe it with Azure OpenAI** in one click, then download the transcript.
+
+`Python` `Streamlit` `Azure OpenAI` `Speech-to-text`
+
 </td>
 </tr>
 </table>
