@@ -82,6 +82,19 @@ Answers questions **only from your own documents** using **Retrieval-Augmented G
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🎧 [Customer Support Bot with Memory](https://github.com/Adaline818/customer-support-memory)
+A support chatbot that **remembers each customer's past issues** across sessions. Sends only the **last 3 issues** to the model as context and keeps every customer's history separate.
+
+`Python` `Azure OpenAI` `JSON memory` `Logging`
+
+</td>
+<td width="50%" valign="top">
+
+</td>
+</tr>
 </table>
 
 ---
